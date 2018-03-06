@@ -12,7 +12,7 @@
 
 ***
 
-![diagrama](http://appssoluciones.com/upm/diagrama.png)
+![diagrama](http://appssoluciones.com/upm/diagrama.jpg)
 
 ## DTOs
 
