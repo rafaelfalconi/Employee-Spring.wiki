@@ -13,3 +13,8 @@
 ***
 
 ![diagrama](http://appssoluciones.com/upm/diagrama.png)
+
+## DTOs
+
+***
+Son los objetos de transferencias del Api, para recibir los datos de entrada(input) y el los datos de salida(output)
