@@ -7,4 +7,4 @@
 * Spring-boot
 * MongoDB
 
-![Persistencia](http://appssoluciones.com/upm/diagrama-spring.png)
+![diagrama](http://appssoluciones.com/upm/diagrama-spring.png)
