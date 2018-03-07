@@ -1,9 +1,8 @@
 # Proyecto Employee Con tecnología Spring
-***
+
 
 ## Tecnologías
 
-***
 > **Spring-boot**
 > **MongoDB**
 
