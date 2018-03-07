@@ -9,6 +9,7 @@
 ## Prototipo de interfaz
 ![principal](https://image.ibb.co/dLCqyS/IMG_20180307_124856.jpg)
 ![empleado](https://image.ibb.co/iHVok7/IMG_20180307_125540.jpg)
+[Categoria](../Category)
 ![categoria](https://image.ibb.co/bKfAyS/IMG_20180307_125943.jpg)
 
 ## Persisntecia del proyecto Employee
