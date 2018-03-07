@@ -19,7 +19,11 @@ Tiempo estimando:,tiempo real:
 ## Prototipo de interfaz
 
 ***
-
+![interface](https://ibb.co/i4AhCn)
 ## Tares
 
 ***
+### Tarea 1
+Tiempo estimado: 1:30H , Tiempo real: ??H
+Creación de página "Category"
+Agregar al menú de navegación un link a la pagina de category la cual desplegara con el titulo de la pagina.
