@@ -4,8 +4,8 @@
 ## Tecnologías
 
 ***
->* **Spring-boot**
->* **MongoDB**
+> **Spring-boot**
+> **MongoDB**
 
 
 ## Persisntecia del proyecto Employee
