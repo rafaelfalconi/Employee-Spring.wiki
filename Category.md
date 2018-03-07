@@ -19,7 +19,7 @@ Tiempo estimando:,tiempo real:
 ## Prototipo de interfaz
 
 ***
-![interface](https://ibb.co/i4AhCn)
+![interface](https://image.ibb.co/fN7Usn/pantallas.png)
 ## Tares
 
 ***
