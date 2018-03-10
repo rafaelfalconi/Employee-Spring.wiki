@@ -15,7 +15,7 @@
 ## Persisntecia del proyecto Employee
 
 
-![diagrama](http://appssoluciones.com/upm/diagrama.jpg)
+![diagrama](https://image.ibb.co/kpLZDS/Main.png)
 
 ## DTOs
 
