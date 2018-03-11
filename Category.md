@@ -1,5 +1,6 @@
 # Category
-
+> [Isuue#1](../issues/1) <br>
+> Autor:Rafael Falconí 
 ***
 
 ## Resumen
@@ -7,10 +8,7 @@
 ***
 Tiempo estimando:,tiempo real:
 
-* crear categoría.
-* listar categorías.
-* eliminar categoría.
-* editar categoría.
+* crud category
 
 ### Test
 * En el menú principal se desplegara una opción  llamada "Categoría", deberá redireccionar a una nueva pagina.
