@@ -7,10 +7,10 @@
 > **MongoDB**
 
 ## Prototipo de interfaz
-![principal](https://image.ibb.co/dLCqyS/IMG_20180307_124856.jpg)
-![empleado](https://image.ibb.co/iHVok7/IMG_20180307_125540.jpg)
+![principal](https://github.com/rafaelfalconi/docs/blob/master/images/Captura.PNG)
+![empleado](https://github.com/rafaelfalconi/docs/blob/master/images/empleado.PNG)
 [Categoria](../Category)
-![categoria](https://image.ibb.co/bKfAyS/IMG_20180307_125943.jpg)
+![categoria](https://github.com/rafaelfalconi/docs/blob/master/images/Category.PNG)
 
 ## Persisntecia del proyecto Employee
 
