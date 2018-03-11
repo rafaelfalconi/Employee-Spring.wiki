@@ -1,5 +1,5 @@
 # Category
-> [Isuue#1](../issues/1) <br>
+> [Issue#2](../issues/2) <br>
 > Autor:Rafael Falconí 
 ***
 
