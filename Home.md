@@ -3,8 +3,8 @@
 
 ## Tecnologías
 
-> **Spring-boot**
-> **MongoDB**
+* Spring-boot
+* MongoDB
 
 ## Prototipo de interfaz
 ![principal](https://github.com/rafaelfalconi/docs/blob/master/images/Captura.PNG)
