@@ -33,7 +33,7 @@ Agregar al menú de navegación un link a la pagina de category con su titulo.
 
 Creación del modelo category
 
-### Tarea 2
+### Tarea 3
 > Tiempo estimado: 1:00H , Tiempo real: 2:00H <br>
 > Creación de página "Category" 
 
