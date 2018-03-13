@@ -30,6 +30,7 @@ Github
 Se utilizará un flujo de trabajo ramificado (Git Workflow). Una rama por Historia, con aportaciones frecuentes a develop, y dividido por tareas
 ## Prototipo de interfaz
 ![principal](https://github.com/rafaelfalconi/docs/blob/master/images/Captura.PNG)
+[Employee](../Employee)
 ![empleado](https://github.com/rafaelfalconi/docs/blob/master/images/empleado.PNG)
 [Categoria](../Category)
 ![categoria](https://github.com/rafaelfalconi/docs/blob/master/images/Category.PNG)
