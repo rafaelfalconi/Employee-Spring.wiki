@@ -22,6 +22,22 @@ Tiempo estimando:,tiempo real:
 
 ***
 ### Tarea 1
-Tiempo estimado: 3:00H , Tiempo real: ??H
-Creación de página "Category"
-Agregar al menú de navegación un link a la pagina de category la cual desplegara la lista de categorías creadas.
+> Tiempo estimado: 1:00H , Tiempo real: 1:10H <br>
+> Creación de página "Category" 
+
+Agregar al menú de navegación un link a la pagina de category con su titulo.
+
+### Tarea 2
+> Tiempo estimado: 0:30H , Tiempo real: 1:00H <br>
+> Creación de página "Category" 
+
+Creación del modelo category
+
+### Tarea 2
+> Tiempo estimado: 1:00H , Tiempo real: 2:00H <br>
+> Creación de página "Category" 
+
+Agregar tabla con cabecera y paginación con datos de prueba.
+
+
+
