@@ -22,6 +22,6 @@ Tiempo estimando:,tiempo real:
 
 ***
 ### Tarea 1
-Tiempo estimado: 1:30H , Tiempo real: ??H
+Tiempo estimado: 3:00H , Tiempo real: ??H
 Creación de página "Category"
-Agregar al menú de navegación un link a la pagina de category la cual desplegara con el titulo de la pagina.
+Agregar al menú de navegación un link a la pagina de category la cual desplegara la lista de categorías creadas.
