@@ -39,5 +39,11 @@ Creación del modelo category
 
 Agregar tabla con cabecera y paginación con datos de prueba.
 
+### Tarea 4
+> Tiempo estimado: 1:50H , Tiempo real: ?H <br>
+>Creación servicio listar category
+
+Creación del servicio que devuelve las categorías almacenadas en la base de datos.
+
 
 
