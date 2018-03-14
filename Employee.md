@@ -17,24 +17,24 @@ Tiempo estimando:,tiempo real:
 ## Prototipo de interfaz
 
 ***
-![interface](https://image.ibb.co/fN7Usn/pantallas.png)
+![interface](https://image.ibb.co/nystVH/Captura.png)
 ## Tares
 
 ***
 ### Tarea 1
-> Tiempo estimado: 1:00H , Tiempo real: 1:16H <br>
+> Tiempo estimado: 1:00H , Tiempo real: 0:80H <br>
 > Creación de página "Employee" 
 
 Agregar al menú de navegación un link a la pagina de employee con su titulo.
 
 ### Tarea 2
-> Tiempo estimado: 0:50H , Tiempo real: 1:00H <br>
+> Tiempo estimado: 0:50H , Tiempo real: 0:60H <br>
 > Creación del modelo "Employee" 
 
 Creación del modelo category
 
 ### Tarea 3
-> Tiempo estimado: 1:00H , Tiempo real: 2:00H <br>
+> Tiempo estimado: 1:00H , Tiempo real: 1:50H <br>
 > Creación de listado de "Employee" 
 
 Agregar tabla con cabecera y paginación con datos de prueba.
