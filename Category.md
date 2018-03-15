@@ -40,10 +40,22 @@ Creación del modelo category
 Agregar tabla con cabecera y paginación con datos de prueba.
 
 ### Tarea 4
-> Tiempo estimado: 1:50H , Tiempo real: ?H <br>
+> Tiempo estimado: 1:50H , Tiempo real: 2:00H <br>
 >Creación servicio listar category
 
 Creación del servicio que devuelve las categorías almacenadas en la base de datos.
+
+### Tarea 5
+> Tiempo estimado: 1:20H , Tiempo real: 1:80H <br>
+>Creación servicio listar category por id
+
+Creación del servicio que devuelve una categoría almacenadas en la base de datos por su id
+
+### Tarea 6
+> Tiempo estima: 1:00, Timpo real:?<br>
+>consumir api del lado de angular
+
+Consumir api de listado de categoria y listar categoria por id de lado del cliente.
 
 
 
