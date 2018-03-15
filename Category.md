@@ -49,7 +49,7 @@ Creación del servicio que devuelve las categorías almacenadas en la base de da
 > Tiempo estimado: 1:20H , Tiempo real: 1:80H <br>
 >Creación servicio listar category por id
 
-Creación del servicio que devuelve una categoría almacenadas en la base de datos por su id
+Creación del servicio que devuelve una categoría almacenada en la base de datos por su id
 
 ### Tarea 6
 > Tiempo estima: 1:00, Timpo real:?<br>
