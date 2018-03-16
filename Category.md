@@ -52,10 +52,19 @@ Creación del servicio que devuelve las categorías almacenadas en la base de da
 Creación del servicio que devuelve una categoría almacenada en la base de datos por su id
 
 ### Tarea 6
-> Tiempo estima: 1:00, Timpo real:?<br>
+> Tiempo estima: 1:00, Timpo real:1:50H<br>
 >consumir api del lado de angular
 
 Consumir api de listado de categoria y listar categoria por id de lado del cliente.
 
+### Tarea 7
+> Tiempo estimado: 1:00H , Tiempo real: ?H <br>
+>Creación servicio creación category
 
+Creación del servicio para la creación de category e inserción en la base de datos.
 
+### Tarea 8
+> Tiempo estimado: 1:00H , Tiempo real: ?H <br>
+>Creación servicio edición category
+
+Creación del servicio para la edición de category.
