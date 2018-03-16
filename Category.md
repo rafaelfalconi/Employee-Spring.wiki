@@ -58,7 +58,7 @@ Creación del servicio que devuelve una categoría almacenada en la base de dato
 Consumir api de listado de categoria y listar categoria por id de lado del cliente.
 
 ### Tarea 7
-> Tiempo estimado: 1:00H , Tiempo real: ?H <br>
+> Tiempo estimado: 1:00H , Tiempo real: 1:10H <br>
 >Creación servicio creación category
 
 Creación del servicio para la creación de category e inserción en la base de datos.
