@@ -64,7 +64,13 @@ Consumir api de listado de categoria y listar categoria por id de lado del clien
 Creación del servicio para la creación de category e inserción en la base de datos.
 
 ### Tarea 8
-> Tiempo estimado: 1:00H , Tiempo real: ?H <br>
+> Tiempo estimado: 1:00H , Tiempo real: 1:20H <br>
 >Creación servicio edición category
 
 Creación del servicio para la edición de category.
+
+### Tarea 9
+> Tiempo estimado: 0:90H , Tiempo real: 1:00H <br>
+>Creación servicio edición category
+
+Integrar servicio de creación y edición de category con cliente
