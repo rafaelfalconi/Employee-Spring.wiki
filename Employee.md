@@ -46,7 +46,7 @@ Agregar tabla con cabecera y paginación con datos de prueba.
 Creación del servicio que devuelve los empleados almacenados en la base de datos.
 
 ### Tarea 5
-> Tiempo estimado: 1:20H , Tiempo real: ? <br>
+> Tiempo estimado: 1:20H , Tiempo real: 2:10H <br>
 >Creación servicio listar employee por id
 
 Creación del servicio que devuelve un employee almacenado en la base de datos por su id
