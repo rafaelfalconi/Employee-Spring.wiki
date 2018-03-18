@@ -51,5 +51,12 @@ Creación del servicio que devuelve los empleados almacenados en la base de dato
 
 Creación del servicio que devuelve un employee almacenado en la base de datos por su id
 
+### Tarea 5
+> Tiempo estimado: 1:50H , Tiempo real: ? <br>
+>Integración de servicio de busqueda y listado en angular
+
+Consumir api de listado de employee listar employee a por id de lado del cliente.
+
+
 
 
