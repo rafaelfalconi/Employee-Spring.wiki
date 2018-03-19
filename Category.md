@@ -71,6 +71,6 @@ Creación del servicio para la edición de category.
 
 ### Tarea 9
 > Tiempo estimado: 0:90H , Tiempo real: 1:00H <br>
->Creación servicio edición category
+>Integración de servicios
 
 Integrar servicio de creación y edición de category con cliente
