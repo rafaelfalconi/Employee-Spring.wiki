@@ -58,7 +58,7 @@ Creación del servicio que devuelve un employee almacenado en la base de datos p
 Consumir api de listado de employee listar employee a por id de lado del cliente.
 
 ### Tarea 7
-> Tiempo estimado: 1:20H , Tiempo real: 2:10H <br>
+> Tiempo estimado: 2:00H , Tiempo real: ?H <br>
 >Creación servicio crear employee por id
 
 Creación del servicio que crea un employee  y almacenarlo en la base de datos.
