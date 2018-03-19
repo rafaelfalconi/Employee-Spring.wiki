@@ -69,4 +69,9 @@ Creación del servicio que crea un employee  y almacenarlo en la base de datos.
 
 Creación de edición de employee por su id.
 
+### Tarea 9
+> Tiempo estimado: 0:90H , Tiempo real: 1:10H <br>
+>Integración de servicios 
+
+Integrar servicio de creación y edición de employee con cliente
 
