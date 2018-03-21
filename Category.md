@@ -74,3 +74,7 @@ Creación del servicio para la edición de category.
 >Integración de servicios
 
 Integrar servicio de creación y edición de category con cliente
+
+### Tarea 10
+>Tiempo estimado: 1H, tiempo real :  ?H<br>
+>Refactor
